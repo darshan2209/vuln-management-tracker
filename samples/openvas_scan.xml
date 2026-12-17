@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report id="synthetic-openvas-1" format_id="xml">
+<report_format><name>XML</name></report_format>
+<results start="1" max="10">
+<result id="r1">
+<name>SSL/TLS Weak Cipher Suites</name>
+<host>192.168.10.10</host>
+<port>443/tcp</port>
+<threat>High</threat>
+<description>The SSL/TLS service on this host offers weak cipher suites that should be disabled.</description>
+<nvt oid="1.3.6.1.4.1.25623.1.0.900001">
+<name>SSL/TLS Weak Cipher Suites</name>
+<cve>CVE-2024-33333</cve>
+<cvss_base>7.4</cvss_base>
+</nvt>
+</result>
+<result id="r2">
+<name>Unpatched DNS Server Cache Poisoning Risk</name>
+<host>192.168.10.12</host>
+<port>53/udp</port>
+<threat>Medium</threat>
+<description>The DNS server on this host is missing a patch for a cache poisoning issue.</description>
+<nvt oid="1.3.6.1.4.1.25623.1.0.900002">
+<name>Unpatched DNS Server Cache Poisoning Risk</name>
+<cve>CVE-2023-44444</cve>
+<cvss_base>5.9</cvss_base>
+</nvt>
+</result>
+</results>
+</report>

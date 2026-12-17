@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NessusClientData_v2>
+<Policy><policyName>Synthetic Lab Scan</policyName></Policy>
+<Report name="Synthetic Lab Scan">
+<ReportHost name="192.168.10.10"><HostProperties><tag name="host-ip">192.168.10.10</tag></HostProperties>
+<ReportItem port="443" svc_name="www" protocol="tcp" severity="3" pluginID="100001" pluginName="TLS Certificate Expiry Allows Interception" pluginFamily="General"><plugin_output>Synthetic output for TLS Certificate Expiry Allows Interception.</plugin_output><description>The TLS service on this host uses a certificate chain that allows interception of encrypted traffic.</description><risk_factor>Critical</risk_factor><solution>Apply the vendor fix.</solution><cve>CVE-2024-12345</cve><cvss_base_score>9.8</cvss_base_score><exploit_available>true</exploit_available></ReportItem>
+<ReportItem port="22" svc_name="www" protocol="tcp" severity="3" pluginID="100002" pluginName="OpenSSH Authentication Bypass Weakness" pluginFamily="General"><plugin_output>Synthetic output for OpenSSH Authentication Bypass Weakness.</plugin_output><description>The OpenSSH version on this host is affected by an authentication weakness.</description><risk_factor>High</risk_factor><solution>Apply the vendor fix.</solution><cve>CVE-2023-99999</cve><cvss_base_score>7.5</cvss_base_score><exploit_available>false</exploit_available></ReportItem>
+</ReportHost>
+<ReportHost name="192.168.10.11"><HostProperties><tag name="host-ip">192.168.10.11</tag></HostProperties>
+<ReportItem port="3306" svc_name="www" protocol="tcp" severity="3" pluginID="100003" pluginName="MySQL Default Credentials Check" pluginFamily="General"><plugin_output>Synthetic output for MySQL Default Credentials Check.</plugin_output><description>The database service accepts a known default credential pair.</description><risk_factor>Medium</risk_factor><solution>Apply the vendor fix.</solution><cve>CVE-2024-22222</cve><cvss_base_score>5.3</cvss_base_score><exploit_available>false</exploit_available></ReportItem>
+<ReportItem port="8080" svc_name="www" protocol="tcp" severity="3" pluginID="100005" pluginName="Web Framework Remote Code Execution" pluginFamily="General"><plugin_output>Synthetic output for Web Framework Remote Code Execution.</plugin_output><description>The web framework on this host allows unauthenticated remote code execution. An exploit is available for this issue.</description><risk_factor>High</risk_factor><solution>Apply the vendor fix.</solution><cve>CVE-2025-11111</cve><cvss_base_score>8.1</cvss_base_score><exploit_available>true</exploit_available></ReportItem>
+</ReportHost>
+<ReportHost name="192.168.10.12"><HostProperties><tag name="host-ip">192.168.10.12</tag></HostProperties>
+<ReportItem port="80" svc_name="www" protocol="tcp" severity="3" pluginID="100004" pluginName="HTTP Server Banner Disclosure" pluginFamily="General"><plugin_output>Synthetic output for HTTP Server Banner Disclosure.</plugin_output><description>The web server banner discloses version information to unauthenticated users.</description><risk_factor>Low</risk_factor><solution>Apply the vendor fix.</solution><cve></cve><cvss_base_score>3.1</cvss_base_score><exploit_available>false</exploit_available></ReportItem>
+</ReportHost>
+</Report>
+</NessusClientData_v2>
